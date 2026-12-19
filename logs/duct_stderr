@@ -1,0 +1,98 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:41:55,306 [    INFO] Validating 69 files
+2026-12-19 12:42:03,689 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:03,712 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:03,718 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:03,974 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:04,018 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:04,173 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:04,238 [    INFO] [1/69] sub-6C-4/sub-6C-4_ses-20240928T192014_ecephys.nwb: OK
+2026-12-19 12:42:04,275 [    INFO] [2/69] sub-4C-3/sub-4C-3_ses-20240928T165423_ecephys.nwb: OK
+2026-12-19 12:42:04,326 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:04,347 [    INFO] [3/69] sub-12G-3/sub-12G-3_ses-20240928T165243_ecephys.nwb: OK
+2026-12-19 12:42:04,433 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:42:04,517 [    INFO] [4/69] sub-7D-2/sub-7D-2_ses-20240928T165426_ecephys.nwb: OK
+2026-12-19 12:42:04,636 [    INFO] [5/69] sub-5C-4/sub-5C-4_ses-20240928T165050_ecephys.nwb: OK
+2026-12-19 12:42:04,723 [    INFO] [6/69] sub-9E-5/sub-9E-5_ses-20240928T165423_ecephys.nwb: OK
+2026-12-19 12:42:04,930 [    INFO] [7/69] sub-6C-3/sub-6C-3_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:05,021 [    INFO] [8/69] sub-5C-1/sub-5C-1_ses-20240928T165106_ecephys.nwb: OK
+2026-12-19 12:42:06,302 [    INFO] [9/69] sub-8D-1/sub-8D-1_ses-20240928T165423_ecephys.nwb: OK
+2026-12-19 12:42:06,348 [    INFO] [10/69] sub-6C-0/sub-6C-0_ses-20240928T165425_ecephys.nwb: OK
+2026-12-19 12:42:06,504 [    INFO] [11/69] sub-11G-3/sub-11G-3_ses-20240928T165427_ecephys.nwb: OK
+2026-12-19 12:42:06,676 [    INFO] [12/69] sub-6C-1/sub-6C-1_ses-20240928T165420_ecephys.nwb: OK
+2026-12-19 12:42:06,851 [    INFO] [13/69] sub-9E-1/sub-9E-1_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:07,080 [    INFO] [14/69] sub-8D-3/sub-8D-3_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:07,138 [    INFO] [15/69] sub-5C-3/sub-5C-3_ses-20240928T165243_ecephys.nwb: OK
+2026-12-19 12:42:07,238 [    INFO] [16/69] sub-3C-6/sub-3C-6_ses-20240928T165423_ecephys.nwb: OK
+2026-12-19 12:42:08,592 [    INFO] [17/69] sub-2B-2/sub-2B-2_ses-20240928T165424_ecephys.nwb: OK
+2026-12-19 12:42:08,623 [    INFO] [18/69] sub-6C-2/sub-6C-2_ses-20240928T165241_ecephys.nwb: OK
+2026-12-19 12:42:08,821 [    INFO] [19/69] sub-7D-1/sub-7D-1_ses-20240928T165425_ecephys.nwb: OK
+2026-12-19 12:42:08,848 [    INFO] [20/69] sub-10F-0/sub-10F-0_ses-20240928T165427_ecephys.nwb: OK
+2026-12-19 12:42:09,203 [    INFO] [21/69] sub-4C-2/sub-4C-2_ses-20240928T164959_ecephys.nwb: OK
+2026-12-19 12:42:09,237 [    INFO] [22/69] sub-3C-2/sub-3C-2_ses-20240928T192008_ecephys.nwb: OK
+2026-12-19 12:42:09,581 [    INFO] [23/69] sub-10F-8/sub-10F-8_ses-20240928T165425_ecephys.nwb: OK
+2026-12-19 12:42:09,620 [    INFO] [24/69] sub-9E-6/sub-9E-6_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:10,711 [    INFO] [25/69] sub-8D-4/sub-8D-4_ses-20240928T165242_ecephys.nwb: OK
+2026-12-19 12:42:10,955 [    INFO] [26/69] sub-2B-1/sub-2B-1_ses-20240928T165427_ecephys.nwb: OK
+2026-12-19 12:42:11,070 [    INFO] [27/69] sub-3C-7/sub-3C-7_ses-20240928T165425_ecephys.nwb: OK
+2026-12-19 12:42:11,095 [    INFO] [28/69] sub-2B-0/sub-2B-0_ses-20240928T165049_ecephys.nwb: OK
+2026-12-19 12:42:11,327 [    INFO] [29/69] sub-5C-5/sub-5C-5_ses-20240928T165426_ecephys.nwb: OK
+2026-12-19 12:42:11,421 [    INFO] [30/69] sub-7D-7/sub-7D-7_ses-20240928T165241_ecephys.nwb: OK
+2026-12-19 12:42:11,613 [    INFO] [31/69] sub-7D-6/sub-7D-6_ses-20240928T165421_ecephys.nwb: OK
+2026-12-19 12:42:11,931 [    INFO] [32/69] sub-3C-1/sub-3C-1_ses-20240928T165241_ecephys.nwb: OK
+2026-12-19 12:42:12,768 [    INFO] [33/69] sub-7D-5/sub-7D-5_ses-20240928T165048_ecephys.nwb: OK
+2026-12-19 12:42:12,986 [    INFO] [34/69] sub-9E-3/sub-9E-3_ses-20240928T165423_ecephys.nwb: OK
+2026-12-19 12:42:13,165 [    INFO] [35/69] sub-9E-4/sub-9E-4_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:13,433 [    INFO] [36/69] sub-11G-2/sub-11G-2_ses-20240928T165427_ecephys.nwb: OK
+2026-12-19 12:42:13,531 [    INFO] [37/69] sub-9E-8/sub-9E-8_ses-20240928T165424_ecephys.nwb: OK
+2026-12-19 12:42:13,799 [    INFO] [38/69] sub-10F-3/sub-10F-3_ses-20240928T165423_ecephys.nwb: OK
+2026-12-19 12:42:13,861 [    INFO] [39/69] sub-4C-5/sub-4C-5_ses-20240928T192016_ecephys.nwb: OK
+2026-12-19 12:42:14,307 [    INFO] [40/69] sub-3C-0/sub-3C-0_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:14,915 [    INFO] [41/69] sub-10F-5/sub-10F-5_ses-20240928T165424_ecephys.nwb: OK
+2026-12-19 12:42:15,147 [    INFO] [42/69] sub-12G-0/sub-12G-0_ses-20240928T165425_ecephys.nwb: OK
+2026-12-19 12:42:15,191 [    INFO] [43/69] sub-5C-0/sub-5C-0_ses-20240928T165424_ecephys.nwb: OK
+2026-12-19 12:42:15,421 [    INFO] [44/69] sub-4C-0/sub-4C-0_ses-20240928T165242_ecephys.nwb: OK
+2026-12-19 12:42:15,603 [    INFO] [45/69] sub-3C-4/sub-3C-4_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:16,098 [    INFO] [46/69] sub-12G-1/sub-12G-1_ses-20240928T165245_ecephys.nwb: OK
+2026-12-19 12:42:16,265 [    INFO] [47/69] sub-4C-1/sub-4C-1_ses-20240928T165426_ecephys.nwb: OK
+2026-12-19 12:42:16,495 [    INFO] [48/69] sub-9E-7/sub-9E-7_ses-20240928T165425_ecephys.nwb: OK
+2026-12-19 12:42:16,970 [    INFO] [49/69] sub-8D-0/sub-8D-0_ses-20240928T165424_ecephys.nwb: OK
+2026-12-19 12:42:17,276 [    INFO] [50/69] sub-9E-2/sub-9E-2_ses-20240928T165423_ecephys.nwb: OK
+2026-12-19 12:42:17,518 [    INFO] [51/69] sub-7D-4/sub-7D-4_ses-20240928T165241_ecephys.nwb: OK
+2026-12-19 12:42:17,554 [    INFO] [52/69] sub-10F-2/sub-10F-2_ses-20240928T165008_ecephys.nwb: OK
+2026-12-19 12:42:17,714 [    INFO] [53/69] sub-10F-1/sub-10F-1_ses-20240928T165018_ecephys.nwb: OK
+2026-12-19 12:42:18,308 [    INFO] [54/69] sub-3C-5/sub-3C-5_ses-20240928T165422_ecephys.nwb: OK
+2026-12-19 12:42:18,443 [    INFO] [55/69] sub-8D-2/sub-8D-2_ses-20240928T165045_ecephys.nwb: OK
+2026-12-19 12:42:18,563 [    INFO] [56/69] sub-7D-3/sub-7D-3_ses-20240928T165424_ecephys.nwb: OK
+2026-12-19 12:42:19,261 [    INFO] [57/69] sub-5C-2/sub-5C-2_ses-20240928T165241_ecephys.nwb: OK
+2026-12-19 12:42:19,484 [    INFO] [58/69] sub-9E-0/sub-9E-0_ses-20240928T165047_ecephys.nwb: OK
+2026-12-19 12:42:19,572 [    INFO] [59/69] sub-11G-4/sub-11G-4_ses-20240928T165426_ecephys.nwb: OK
+2026-12-19 12:42:19,724 [    INFO] [60/69] sub-10F-4/sub-10F-4_ses-20240928T165229_ecephys.nwb: OK
+2026-12-19 12:42:19,954 [    INFO] [61/69] sub-3C-3/sub-3C-3_ses-20240928T165421_ecephys.nwb: OK
+2026-12-19 12:42:20,329 [    INFO] [62/69] sub-1A-0/sub-1A-0_ses-20240928T165245_ecephys.nwb: OK
+2026-12-19 12:42:20,549 [    INFO] [63/69] sub-12G-2/sub-12G-2_ses-20240928T165429_ecephys.nwb: OK
+2026-12-19 12:42:20,760 [    INFO] [64/69] sub-7D-0/sub-7D-0_ses-20240928T165425_ecephys.nwb: OK
+2026-12-19 12:42:21,190 [    INFO] [65/69] sub-4C-4/sub-4C-4_ses-20240928T165427_ecephys.nwb: OK
+2026-12-19 12:42:21,476 [    INFO] [66/69] sub-10F-7/sub-10F-7_ses-20240928T165426_ecephys.nwb: OK
+2026-12-19 12:42:21,534 [    INFO] [67/69] sub-10F-6/sub-10F-6_ses-20240928T165427_ecephys.nwb: OK
+2026-12-19 12:42:21,641 [    INFO] [68/69] sub-11G-1/sub-11G-1_ses-20240928T165430_ecephys.nwb: OK
+2026-12-19 12:42:21,853 [    INFO] [69/69] sub-11G-0/sub-11G-0_ses-20240928T192015_ecephys.nwb: OK
+2026-12-19 12:42:23,187 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 69
+By severity:
+  INFO: 69
+By validator:
+  dandi: 69
+By standard:
+  DANDI-LAYOUT: 69
+2026-12-19 12:42:23,187 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.41.53Z-3847.log
+2026-12-19 12:42:23,831 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.42.23Z-20416.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
